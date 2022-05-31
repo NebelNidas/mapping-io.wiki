@@ -1,4 +1,4 @@
 `mapping-io` is a library for working with deobfuscation mapping files. It can read and write numerous formats, such as `Tiny` ([example](https://raw.githubusercontent.com/FabricMC/intermediary/master/mappings/1.18.tiny)), `Tiny v2` ([example + spec](https://github.com/FabricMC/tiny-remapper/issues/9)), `Enigma` ([example](https://github.com/FabricMC/yarn/blob/1.19-pre4/mappings/net/minecraft/block/Blocks.mapping)) or `Proguard` ([example + spec](https://www.guardsquare.com/manual/tools/retrace#specifications)). See a list of all currently supported formats [here](https://github.com/FabricMC/mapping-io/tree/master/src/main/java/net/fabricmc/mappingio/format).
 
-If you want to read existing mapping files, head over to [Reading Mappings](https://github.com/FabricMC/mapping-io/wiki/Reading-Mappings).<br>
-If you want to write new mapping files, please visit [Writing Mappings](https://github.com/FabricMC/mapping-io/wiki/Writing-Mappings).
+If you want to read existing mapping files, head over to [Reading Mappings](../Reading-Mappings).<br>
+If you want to write new mapping files, please visit [Writing Mappings](../Writing-Mappings).
