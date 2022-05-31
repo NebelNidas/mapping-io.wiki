@@ -111,7 +111,8 @@ tree.visitComment(MappedElementKind.FIELD, "Negative values will crash the game"
 
 
 
-### Exporting to a file
+
+## Exporting to a file
 After all our renames have been passed to the tree object, we can finally write everything to a file! For this, create a new `MappingWriter` instance:
 ```java
 tree.visitEnd()
