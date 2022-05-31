@@ -47,7 +47,7 @@ Since we do in fact have a new name for it, we can tell our tree to assign that 
 ```java
 tree.visitDstName(MappedElementKind.CLASS, 0, "GoldBlock");
 ```
-The `0` represents the namespace index we want to add this name to, which is always zero in our case as we only have one namespace for custom names, "named" (see [Header Data](#header-data)).
+The `0` represents the namespace index we want to add this name to, which is always zero in our case as we have only added one namespace for custom names: "named" (see [Header Data](#header-data)).
 
 Congratulations! You've successfully processed your first mapping with `mapping-io`.
 
