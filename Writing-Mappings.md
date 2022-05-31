@@ -13,7 +13,7 @@ class_1              → GoldBlock
 
 
 
-## Writing the mappings
+## Providing the structure and data
 To export your mappings to a file, you first have to create a new `MemoryMappingTree` instance:
 ```java
 MemoryMappingTree tree = new MemoryMappingTree();
@@ -49,7 +49,7 @@ tree.visitDstName(MappedElementKind.CLASS, 0, "GoldBlock");
 ```
 The `0` represents the namespace index we want to add this name to, which is always zero in our case as we only have one namespace for custom names, "named" (see [Header Data](#header-data)).
 
-Congratulations! You've successfully passed your first mapping to `mapping-io`.
+Congratulations! You've successfully processed your first mapping with `mapping-io`.
 
 
 #### Fields and methods
@@ -108,3 +108,26 @@ No matter which element you've currently visited, you can always assign a commen
 tree.visitField("field_1", fieldDescriptorOf("field_1")));
 tree.visitComment(MappedElementKind.FIELD, "Negative values will crash the game");
 ```
+
+
+
+### Exporting to a file
+After all our renames have been passed to the tree object, we can finally write everything to a file! For this, create a new `MappingWriter` instance:
+```java
+tree.visitEnd()
+MappingWriter writer = MappingWriter.create(path, MappingFormat.TINY_2);
+```
+You can choose whatever mapping format you like, but note that not all formats support all features. Generally it's best to go with Tiny v2, as it supports everything.
+
+Let's make our tree aware of this writer:
+```java
+tree.accept(writer);
+```
+This automatically writes all of our mappings to the above specified output path.
+
+The only thing that's left now is to close the writer:
+```java
+writer.close();
+```
+
+Congratulations! You've successfully exported your first set of mappings! :D 🏅 
