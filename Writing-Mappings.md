@@ -69,7 +69,7 @@ You may be confused by the `fieldDescriptorOf(Field)` and `methodDescriptorOf(Me
 
 
 #### Method arguments and variables
-Here's where things get tricky: Up until now, using the original source names and sometimes a field/method descriptor were enough to identify a mappable element. Method args and vars on the other hand aren't guaranteed to even have names, you we can't rely on that factor. As a solution, the method arg position, the local variable index and/or the op code of the variable are used.
+Here's where things get tricky: Up until now, using the original source names and sometimes a field/method descriptor were enough to identify a mappable element. Method args and vars on the other hand aren't guaranteed to even have names, so we can't rely on that factor. As a solution, the method arg position, the local variable index and/or the op code of the variable are used.
 
 ##### Method args
 ```java
