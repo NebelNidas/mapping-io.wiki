@@ -115,7 +115,7 @@ tree.visitComment(MappedElementKind.FIELD, "Negative values will crash the game"
 After all our renames have been passed to the tree object, we can finally write everything to a file! For this, create a new `MappingWriter` instance:
 ```java
 tree.visitEnd()
-MappingWriter writer = MappingWriter.create(path, MappingFormat.TINY_2);
+MappingWriter writer = MappingWriter.create(outputFilePath, MappingFormat.TINY_2);
 ```
 You can choose whatever mapping format you like, but note that not all formats support all features. Generally it's best to go with Tiny v2, as it supports everything.
 
